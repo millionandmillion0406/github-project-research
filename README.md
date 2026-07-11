@@ -10,11 +10,10 @@ Works with Claude Code, Cursor, Codex, OpenCode, and 70+ other agents.
 - **快速扫描**: 获取仓库元数据、README 要点、一键评估
 - **深度分析**: 项目架构、技术栈、代码组织、最佳实践
 - **结构化输出**: 核心价值 → 可学之处 → 注意事项 → 关联链接
-- **Token优化**: 标准化流程减少重复指令，节省 80%+ 研究相关 token
 
 ## 📦 安装
 
-### 方式一：Skills CLI（推荐，支持70+Agent）
+### 方式一：Skills CLI（推荐）
 
 ```bash
 npx skills add millionandmillion0406/github-project-research
@@ -30,16 +29,14 @@ npx skills add millionandmillion0406/github-project-research
 
 > "研究一下这个项目 https://github.com/xxx/xxx"
 > "看看这个仓库有什么值得学的"
-> "帮我评估一下这个项目"
 
 Agent 会自动执行研究流水线并输出结构化报告。
 
 ## 📋 输出示例
 
-```markdown
+```
 # 项目名称
 ⭐ 10K | 🍴 2K | MIT
-
 **一句话总结**
 
 ## 📦 基本信息
@@ -51,22 +48,13 @@ Agent 会自动执行研究流水线并输出结构化报告。
 ## 💡 可学之处
 - 要点1
 - 要点2
-
-## ⚠️ 注意
-{注意事项}
 ```
 
-## 🧠 Token 优化说明
+## 关于 Token 节省
 
-本技能将"研究 GitHub 项目"这个重复性工作固化为标准化流程：
+这个 skill 做的事很简单：把"研究一个 GitHub 项目"这个重复流程（先看什么、怎么看、什么格式输出）固定下来，不用每次重新交代。
 
-| 环节 | 手动操作 | 使用技能后 |
-|:----|:--------|:---------|
-| 理解需求+方向 | ~200 tokens | 一句话触发 |
-| 解释研究方法 | ~400 tokens | 内置在技能中 |
-| 决定看什么 | ~300 tokens | 标准化流程 |
-| 调整输出格式 | ~300 tokens | 固定模板 |
-| **合计** | **~1200+ tokens** | **~50 tokens** |
+单次节省不多，但如果经常研究项目，累计下来能省掉一些来回确认的 overhead。具体省多少取决于研究频率和深度。
 
 ## 📄 许可证
 
